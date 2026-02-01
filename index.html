@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>爆弾回避ゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="ui">
+            <div>スコア: <span id="score">0</span></div>
+            <div>生存時間: <span id="time">0.0</span>秒</div>
+        </div>
+        <div id="player"></div>
+        <div id="instructions">
+            左右矢印キーまたはマウスで移動
+        </div>
+        <div id="gameOver">
+            <h2>ゲームオーバー！</h2>
+            <p>最終スコア: <span id="finalScore">0</span></p>
+            <p>生存時間: <span id="finalTime">0.0</span>秒</p>
+            <button id="restartBtn">もう一度プレイ</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
